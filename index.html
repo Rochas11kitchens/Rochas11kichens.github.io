@@ -1,0 +1,100 @@
+/* ==========================================
+CONFIGURACIÓN GENERAL
+========================================== */
+:root {
+    --azul-marino: #0A2342;
+    --dorado: #D4AF37;
+    --dorado-claro: #F0D77B;
+    --blanco: #FFFFFF;
+    --gris-claro: #F8F9FA;
+    --gris-texto: #333333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--gris-texto);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 60px 0;
+}
+
+.bg-light {
+    background-color: var(--gris-claro);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    color: var(--azul-marino);
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    width: 80px;
+    height: 3px;
+    background-color: var(--dorado);
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    color: #555;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: var(--dorado);
+    color: var(--azul-marino);
+    padding: 12px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: 2px solid var(--dorado);
+}
+
+.btn-primary:hover {
+    background-color: transparent;
+    color: var(--dorado);
+}
+
+.btn-whatsapp {
+    display: inline-block;
+    background-color: #25D366;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 500;
+    margin-top: 8px;
+    transition: opacity 0.3s;
+}
+
+.btn-whatsapp:hover {
+    opacity: 0.9;
+}
+
+/* ==========================================
+ENCABEZADO
+================================
